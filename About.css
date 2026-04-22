@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: white;
+}
+
+.logo {
+  color: #0f3d3e;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+nav a.active {
+  color: #0f3d3e;
+  font-weight: bold;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 70px 20px 40px;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #0f3d3e;
+}
+
+.about-hero p {
+  color: #666;
+  font-size: 18px;
+}
+
+.about-cards {
+  display: flex;
+  gap: 35px;
+  padding: 40px 60px 80px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.about-card {
+  background: white;
+  width: 320px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-card h3 {
+  color: #0f3d3e;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.about-card p {
+  color: #555;
+  line-height: 1.8;
+  word-spacing: 2px;
+}
+.services {
+  background: #0f3d3e;
+  color: white;
+  padding: 80px 60px;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.services-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.services-header p {
+  margin-top: 10px;
+  color: #cbd5d1;
+}
+
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 25px;
+}
+
+.service-card:hover {
+ 
+  background: #1c5a5c;
+}
+
+.service-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #cbd5d1;
+}
+.service-card {
+   position: relative; 
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border:2px solid #174b4d;
+   border-radius: 15px; 
+}
+
+ .icon {
+   position: absolute;   
+  top: 20px;           
+  left: 20px;          
+  font-size: 24px;
+}
+
+.service-card h3 {
+  margin-top: 50px; 
+}
+
+.arrow{
+  display: flex;  
+justify-content: flex-end;
+
+  font-size: 24px; 
+  
+}
+

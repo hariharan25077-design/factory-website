@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  padding: 40px;
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+.grid {
+  display: grid;
+ grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+ 
+}
+
+.card:hover {
+   transform: translateY(-5px); 
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
